@@ -1,0 +1,28 @@
+name: waterlevel_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.18
+  - numpy=2.0.1
+  - pandas=2.3.1
+  - matplotlib=3.10.0
+  - opencv=4.10.0
+  - pillow=11.3.0
+  - pyside6=6.7.3
+  - tqdm=4.67.1
+  - colorama=0.4.6
+  - nomkl=3.0
+  - pip=25.1
+  - pip:
+    - boto3==1.40.0
+    - botocore==1.40.0
+    - coloredlogs==15.0.1
+    - flatbuffers==25.2.10
+    - humanfriendly==10.0
+    - jmespath==1.0.1
+    - onnx==1.18.0
+    - onnxruntime==1.22.1
+    - s3transfer==0.13.1
+    - tensorboard
+    - urllib3 
